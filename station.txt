@@ -1,0 +1,7 @@
+D22112 
+Pi5 1gb ram
+Boot FS
+Timothee Venizar
+
+
+Github : 
